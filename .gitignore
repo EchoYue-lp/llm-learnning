@@ -1,0 +1,5 @@
+/target
+gpt2_vocab/
+checkpoints/
+.idea/
+Cargo.lock

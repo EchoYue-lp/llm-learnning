@@ -2,6 +2,12 @@
 name = "mini-llm"
 version = "0.1.0"
 edition = "2021"
+license = "Apache-2.0"
+authors = ["EchoYue-lp"]
+description = "A complete Transformer language model implementation in pure Rust with GPU acceleration"
+repository = "https://github.com/EchoYue-lp/mini-llm"
+keywords = ["rust", "transformer", "llm", "gpu", "metal"]
+categories = ["science"]
 
 [lib]
 name = "mini_llm"
